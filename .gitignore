@@ -1,0 +1,28 @@
+# ===== MDK-ARM (Keil) 编译产物 =====
+Signal_Generator/MDK-ARM/Signal_Generator/
+Signal_Generator/MDK-ARM/DebugConfig/
+Signal_Generator/MDK-ARM/RTE/
+*.uvguix.*
+*.uvoptx
+*.lst
+*.map
+*.scvd
+
+# ===== 通用编译产物 =====
+*.o
+*.d
+*.axf
+*.elf
+*.hex
+*.bin
+*.crf
+*.htm
+*.dep
+*.iex
+*.lnp
+*.bak
+
+# ===== IDE / 系统 =====
+.DS_Store
+Thumbs.db
+*.tmp
